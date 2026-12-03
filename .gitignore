@@ -191,3 +191,14 @@ outputs/
 *.flac
 .DS_Store
 notes/
+
+# Segue app data (rebuilt locally)
+data/library/
+data/cache/
+data/renders/
+data/datasets/
+data/segue.db
+data/ranker.json
+web/node_modules/
+web/dist/
+!web/src/lib/

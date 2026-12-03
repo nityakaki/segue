@@ -1,0 +1,100 @@
+{
+  "name": "Pair model",
+  "dataset": "DJ Mix Dataset tracklists (Kim et al., ISMIR 2020 / DAFx 2022) + Deezer 30 s previews",
+  "what": "Predicts whether a DJ would play track B straight after track A, from their audio.",
+  "algorithm": "Histogram gradient-boosted trees",
+  "n_mixes": 120,
+  "n_real_transitions": 1502,
+  "n_tracks": 1950,
+  "negatives_per_positive": 2,
+  "metrics": {
+    "roc_auc": 0.679,
+    "roc_auc_std": 0.009,
+    "average_precision": 0.506,
+    "rule_baseline_roc_auc": 0.613,
+    "cv": "5-fold grouped by mix (no mix in both train and test)",
+    "all_models": {
+      "gbm": {
+        "roc_auc": 0.679,
+        "roc_auc_std": 0.009,
+        "average_precision": 0.506
+      },
+      "logreg": {
+        "roc_auc": 0.629,
+        "roc_auc_std": 0.014,
+        "average_precision": 0.468
+      }
+    }
+  },
+  "importance": [
+    {
+      "feature": "bpm_gap",
+      "value": 0.1533
+    },
+    {
+      "feature": "low_gap",
+      "value": 0.0705
+    },
+    {
+      "feature": "centroid_ratio",
+      "value": 0.0555
+    },
+    {
+      "feature": "onset_gap",
+      "value": 0.0476
+    },
+    {
+      "feature": "timbre_dist",
+      "value": 0.0407
+    },
+    {
+      "feature": "chroma_corr",
+      "value": 0.0405
+    },
+    {
+      "feature": "dyn_gap",
+      "value": 0.0397
+    },
+    {
+      "feature": "high_gap",
+      "value": 0.0385
+    },
+    {
+      "feature": "pulse_gap",
+      "value": 0.0373
+    },
+    {
+      "feature": "loud_gap",
+      "value": 0.0366
+    },
+    {
+      "feature": "loud_delta",
+      "value": 0.0267
+    },
+    {
+      "feature": "key_conf",
+      "value": 0.0214
+    },
+    {
+      "feature": "key_compat",
+      "value": 0.0104
+    },
+    {
+      "feature": "adjacent_key",
+      "value": 0.0004
+    },
+    {
+      "feature": "relative_key",
+      "value": 0.0002
+    },
+    {
+      "feature": "same_key",
+      "value": 0.0
+    },
+    {
+      "feature": "key_clash",
+      "value": 0.0
+    }
+  ],
+  "trained_at": 1796190591.426812
+}

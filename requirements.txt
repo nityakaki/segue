@@ -3,3 +3,13 @@ numpy
 scipy
 soundfile
 matplotlib
+scikit-learn
+pandas
+pyarrow
+joblib
+fastapi
+uvicorn[standard]
+python-multipart
+httpx
+imageio-ffmpeg
+anthropic

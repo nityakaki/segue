@@ -1,0 +1,76 @@
+{
+  "name": "Cue point model",
+  "dataset": "EDM-CUE (Arg\u00fcello, Lanzend\u00f6rfer & Wattenhofer, 2024), MIT license",
+  "what": "Predicts the bars professional DJs choose as cue points (where they mix in or out).",
+  "algorithm": "Histogram gradient-boosted trees (scikit-learn), class-balanced",
+  "n_tracks": 4710,
+  "n_bars": 982685,
+  "n_cues": 21705,
+  "n_test_tracks": 101,
+  "metrics": {
+    "roc_auc": 0.979,
+    "average_precision": 0.784,
+    "hit_rate_1bar": 0.745,
+    "baseline_every_16_bars_hit_rate": 0.46,
+    "baseline_random_hit_rate": 0.101
+  },
+  "importance": [
+    {
+      "feature": "mod16",
+      "value": 0.6649
+    },
+    {
+      "feature": "rel_pos",
+      "value": 0.2175
+    },
+    {
+      "feature": "bar",
+      "value": 0.0932
+    },
+    {
+      "feature": "mod8",
+      "value": 0.0483
+    },
+    {
+      "feature": "left_mod16",
+      "value": 0.0171
+    },
+    {
+      "feature": "bars_left",
+      "value": 0.0095
+    },
+    {
+      "feature": "mod32",
+      "value": 0.0037
+    },
+    {
+      "feature": "on8",
+      "value": 0.0031
+    },
+    {
+      "feature": "on16",
+      "value": 0.0019
+    },
+    {
+      "feature": "left_mod8",
+      "value": 0.0017
+    },
+    {
+      "feature": "n_bars",
+      "value": 0.0011
+    },
+    {
+      "feature": "left_mod32",
+      "value": 0.0007
+    },
+    {
+      "feature": "on32",
+      "value": -0.0
+    },
+    {
+      "feature": "bpm",
+      "value": -0.0001
+    }
+  ],
+  "trained_at": 1796185624.392103
+}
